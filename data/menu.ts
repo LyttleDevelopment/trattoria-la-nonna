@@ -376,7 +376,6 @@ export const drinkSections: DrinkSection[] = [
   },
   {
     name: "Rode wijnen",
-    note: "Nog te bespreken…",
     items: [
       { id: "cavescovado-montepulciano", name: "Ca’vescovado Montepulciano d’abruzzo", price: 6, priceUnit: "glas", additionalPrice: 25, additionalPriceUnit: "fles" },
       { id: "chianti-classico", name: "Chianti classico", price: 55, priceUnit: "fles" },
