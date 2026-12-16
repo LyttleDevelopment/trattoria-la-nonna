@@ -40,7 +40,7 @@ export const menuSections: MenuSection[] = [
       },
       {
         id: "brushetta-classico",
-        name: "Brushetta classico",
+        name: "Bruschetta classica",
         description: "Tomaat, basilicum, knoflook en extra vierge olijfolie.",
         dineInPrice: 9.5,
         takeawayPrice: 7.5,
@@ -120,7 +120,7 @@ export const menuSections: MenuSection[] = [
       },
       {
         id: "spaghetti-vongole",
-        name: "Spaghetti alla vongole",
+        name: "Spaghetti alle vongole",
         description: "Venusschelpen, knoflook, witte wijn, peterselie en chili.",
         dineInPrice: 22.5,
         takeawayPrice: 20.5,
@@ -129,7 +129,7 @@ export const menuSections: MenuSection[] = [
       },
       {
         id: "linguini-frutti-di-mare",
-        name: "Linguini frutti di mare",
+        name: "Linguine ai frutti di mare",
         description: "Mosselen, venusschelpen, scampi, inktvis, tomaat en witte wijn.",
         dineInPrice: 23.5,
         takeawayPrice: 21.5,
@@ -138,7 +138,7 @@ export const menuSections: MenuSection[] = [
       },
       {
         id: "cacio-e-pepe",
-        name: "Cacio é pepe",
+        name: "Cacio e pepe",
         description: "Pecorino Romano en zwarte peper.",
         dineInPrice: 17.5,
         takeawayPrice: 15.5,
@@ -165,7 +165,7 @@ export const menuSections: MenuSection[] = [
       },
       {
         id: "rigatone-tartufo",
-        name: "Rigatone al tartufo",
+        name: "Rigatoni al tartufo",
         description: "Rigatoni, truffelroom, champignons en parmezaan.",
         dineInPrice: 20.5,
         takeawayPrice: 18.5,
@@ -351,9 +351,9 @@ export const drinkSections: DrinkSection[] = [
   {
     name: "Frisdranken",
     items: [
-      { id: "coca-cola", name: "Coca cola/zero", price: 3 },
+      { id: "coca-cola", name: "Coca-Cola/Zero", price: 3 },
       { id: "sprite", name: "Sprite", price: 3 },
-      { id: "fuze-tea", name: "Fuze tea", price: 3 },
+      { id: "fuze-tea", name: "Fuze Tea", price: 3 },
       { id: "san-pellegrino", name: "San Pellegrino 33cl", price: 4 },
       { id: "plat-water", name: "Plat water 0,5l", price: 4.5 },
       { id: "bruiswater", name: "Bruiswater 0,5l", price: 4.5 },
