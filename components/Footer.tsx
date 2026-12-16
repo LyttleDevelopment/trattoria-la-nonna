@@ -25,6 +25,7 @@ export default function Footer() {
           <p>Opperstraat 18A, 9180 Moerbeke (Lokeren)</p>
           <p><a href="tel:+32499410375">04 99 41 03 75</a></p>
           <p><a href="mailto:info@trattorialanonna.be">info@trattorialanonna.be</a></p>
+          <p>BTW: BE1009316771</p>
         </div>
       </div>
       <div className="footer-bottom page-width">
